@@ -12,6 +12,17 @@ spec:
       labels:
         app: logoutput
     spec:
+      volumes:
+        - name: logs
+          emptyDir: {}
       containers:
-        - name: logoutput
-          image: reidforbus/logoutput:1.9
+        - name: logoutput-generator
+          image: reidforbus/logoutput_generator:1.10
+          volumeMounts:
+            - name: logs
+              mountPath: /usr/src/app/logs
+        - name: logoutput-provider
+          image: reidforbus/logoutput_provider:1.10
+          volumeMounts:
+            - name: logs
+              mountPath: /usr/src/app/logs
