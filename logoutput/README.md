@@ -1,6 +1,6 @@
 # Log Output
 
-A simple program that generates a random hash at startup and logs it every 5 seconds. The current state is also served at port 8002.
+A pair of programs that write a time stamped hash to a log file every 5 seconds and serve the file's contents at port 8002.
 
 ## Usage
 
