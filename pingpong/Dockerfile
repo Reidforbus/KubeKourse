@@ -10,4 +10,4 @@ RUN npm ci
 
 EXPOSE 8003
 
-CMD ["node", "index.js"]
+CMD ["index.js"]

@@ -15,3 +15,4 @@ Submissions for HY DevOps with Kubernetes course exercises
 - [1.8 The project, step 5](https://github.com/Reidforbus/KubeKourse/tree/1.8/todoapp)
 - [1.9 More services](https://github.com/Reidforbus/KubeKourse/tree/1.9/pingpong)
 - [1.10 Even more services](https://github.com/Reidforbus/KubeKourse/tree/1.10/logoutput)
+- [1.11 Persisting data](https://github.com/Reidforbus/KubeKourse/tree/1.11/logoutput)

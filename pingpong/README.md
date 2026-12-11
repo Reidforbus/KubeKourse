@@ -1,6 +1,6 @@
 # PingPong
 
-A simple program that responds with a running counter on `/pingpong`.
+A simple program that responds with a running counter on `/pingpong` and saves it to `logs/pings.txt`
 
 ## Usage
 
@@ -14,7 +14,7 @@ Then, run the program with `node index.js`.
 
 ### Kubernetes
 
-Use manifest files found in `./manifests` to run the app.
+Use manifest files found in `./manifests` to run the app. Requires a persistent volume to be available for saving running count to file.
 
 The ingress is configured [here](https://github.com/Reidforbus/KubeKourse/blob/1.10/logoutput/manifests/ingress.yaml).
 

@@ -14,7 +14,8 @@ spec:
     spec:
       volumes:
         - name: logs
-          emptyDir: {}
+          persistentVolumeClaim:
+            claimName: logoutput-pvc
       containers:
         - name: logoutput-generator
           image: reidforbus/logoutput_generator:1.10
@@ -22,7 +23,7 @@ spec:
             - name: logs
               mountPath: /usr/src/app/logs
         - name: logoutput-provider
-          image: reidforbus/logoutput_provider:1.10
+          image: reidforbus/logoutput_provider:1.11
           volumeMounts:
             - name: logs
               mountPath: /usr/src/app/logs
